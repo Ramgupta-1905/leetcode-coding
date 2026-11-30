@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0705-design-hashset) |
+| [0724-find-pivot-index](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0888-fair-candy-swap) |
 | [0896-monotonic-array](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0896-monotonic-array) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0724-find-pivot-index) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1854-maximum-population-year](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/1854-maximum-population-year) |
 | [1991-find-the-middle-index-in-array](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/1991-find-the-middle-index-in-array) |
