@@ -8,7 +8,7 @@ class Solution {
         double max = sum/k;
         while(end<nums.length){
                 sum = sum-nums[start]+nums[end];
-                max = Math.max(max,sum/k);
+                if(max < sum/k) max = sum/k;
                 start++;
                 end++;
         }
