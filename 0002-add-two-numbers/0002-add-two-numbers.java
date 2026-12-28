@@ -15,20 +15,16 @@ class Solution {
         ListNode res = new ListNode();
         int carry =0;
         ListNode temp = res;
-        while(curr1 !=null || curr2!=null || carry ==1){
-            int num1=0;
-            int num2 =0;
-            if(curr1 != null)
-                 num1 = curr1.val;
-            if(curr2 != null)
-                 num2 = curr2.val;
+        while(curr1 !=null || curr2!=null || carry !=0){
+            int num1= curr1 == null ? 0 : curr1.val;
+            int num2 =curr2 == null ? 0 : curr2.val;
             int sum  = num1+num2+carry;
             temp.val = sum%10;
             carry = sum/10;
             if(curr1 !=null)
-            curr1 = curr1.next;
+                curr1 = curr1.next;
             if(curr2 != null)
-            curr2 = curr2.next;
+                curr2 = curr2.next;
             if (curr1 != null || curr2 != null || carry != 0){
                 temp.next = new ListNode();
                 temp = temp.next;
