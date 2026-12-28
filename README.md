@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0486-predict-the-winner](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0496-next-greater-element-i) |
+| [0506-relative-ranks](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0506-relative-ranks) |
 | [0566-reshape-the-matrix](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0645-set-mismatch) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0436-find-right-interval](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0436-find-right-interval) |
 | [0451-sort-characters-by-frequency](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0645-set-mismatch) |
 | [0888-fair-candy-swap](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0905-sort-array-by-parity) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Ramgupta-1905/leetcode-coding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Greedy
